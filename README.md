@@ -1,3 +1,3 @@
-*******RICARDIO******
+*******RICARDIO*******
 
 ![Animated profile banner](./ricardio.gif)
